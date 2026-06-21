@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>my simple table</title>
+        <style>
+            table{
+                width:350px;
+                box-shadow:0px 2px 4px blue;
+                border-radius:30px;
+            }
+            .up-style{
+                background-color: yellow;
+                
+                height:200px;
+                font-size: 30px;
+                font-family: 'Times New Roman', Times, serif;
+
+            }
+            img{
+                margin-top: -43px;
+                margin-left:50px;
+                border-radius:100%;
+                box-shadow: 0px 2px 3px green;
+            }
+            .down-style{
+                padding-left:45px;
+                background-color: white;
+            }
+            input{
+                width:115px;
+                height:20px;
+                
+            }
+            input:hover{
+                color:blue;
+            }
+            .log-in{
+               background-color: blue; 
+               height: 35px;
+               border-radius:35px;
+               color:black;
+               cursor: pointer;
+               border:none;
+            }
+            .log-in:hover{
+                background-color: rgb(128 8 160);
+            }
+        </style>
+    </head>
+    <body>
+        <table>
+            <tr border-radius="20px" class="up-style">
+                <td align="center">
+                    COLLAGE OF BUSINESS<br>EDUCATION<br><br>
+                        CoSIS<br><br>
+                        
+                </td>
+            </tr>
+            <tr>
+                <td class="down-style">
+                     <img src="C:\Users\MICROSPACE\Pictures\Screenshot_20260226-140949_WhatsApp.jpg" alt="CBE log" class="img" width="80px" height="80px"><br><br>
+                    UserName:<br>
+                    <input type="text" placeholder="Enter UserName"><br><br>
+                    Password:<br>
+                    <input type="password" placeholder="Enter Password"><br><br>
+                    Gender:<br>
+                    <input type="radio" name="Gender" value="male">Male<br>
+                    <input type="radio" name="Gender" value="Famale">Female<br><br>
+                    Date:<br>
+                    <input type="Date" value="date"><br><br>
+                    Phone Number:<br>
+                    <input type="number" value="Phone Number" placeholder="Enter Number"><br><br>
+                    Cource:<br>
+                    <select>
+                        <option>Business Admistraction(BA)</option>
+                        <option>Information Techinology(IT)</option>
+                        <option>Acountacy</option>
+                        <option>Market</option>
+                        <option>Trasport</option>
+                    </select><br><br>
+                    <input type="submit" value="submit" class="log-in">
+                </td>
+            </tr>
+        </table>
+    </body>
+</html>
